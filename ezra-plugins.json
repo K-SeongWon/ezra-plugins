@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "name": "에스라 공식 스토어",
+  "description": "에스라(EZRA)가 직접 만들고 확인한 플러그인",
+  "plugins": [
+    {
+      "id": "kr.ezra.countdown",
+      "name": "카운트다운",
+      "version": "1.0.0",
+      "api": "0.6",
+      "permissions": [
+        "control"
+      ],
+      "description": "예배 시작·순서 전환까지 남은 시간을 메시지 레이어나 스테이지 화면에 보입니다",
+      "author": "K-SeongWon",
+      "package": "packages/kr.ezra.countdown-1.0.0.ezplugin",
+      "sha256": "2dd6d5d12242d6d008d455951e8436b118945afd69dbe0c636319c2667f9a2ab",
+      "size": 343544
+    },
+    {
+      "id": "kr.ezra.quiz",
+      "name": "퀴즈쇼",
+      "version": "1.1.0",
+      "api": "0.6",
+      "permissions": [
+        "control",
+        "file_read",
+        "file_write",
+        "web_page"
+      ],
+      "description": "문제와 보기를 띄우고, 제한 시간이 끝나면 정답을 공개하고, 두 팀 점수를 셉니다. 휴대폰 참가자 페이지로 답을 받고 문제 목록을 저장합니다",
+      "author": "K-SeongWon",
+      "package": "packages/kr.ezra.quiz-1.1.0.ezplugin",
+      "sha256": "b53f663ce0c849f1546a7a3d38ccb5127b0a6b5d9e8ee7d9c7d3a8a9539ef4bd",
+      "size": 394247
+    }
+  ]
+}
