@@ -20,33 +20,35 @@
     {
       "id": "kr.ezra.quiz",
       "name": "퀴즈쇼",
-      "version": "2.0.0",
-      "api": "0.10",
+      "version": "4.0.0",
+      "api": "0.13",
       "permissions": [
         "control",
         "file_read",
         "file_write",
         "web_page"
       ],
-      "description": "문제와 정답은 슬라이드로, 두 팀과 참가자의 점수 막대는 그 위의 플러그인 레이어로 띄웁니다. 휴대폰 참가자 페이지로 답을 받고 문제 목록을 저장합니다",
+      "description": "문제은행에서 문제를 골라 쇼를 만들고, 휴대폰으로 참가한 사람들과 객관식·주관식·부저로 진행합니다. 진행자는 휴대폰이나 노트북에서 정답과 응답을 보며 리모컨처럼 넘깁니다. QR 참가, 환영과 인사, 팀·개인 점수, 엑셀·AI로 문제 채우기, 효과음이 있는 테마",
       "author": "K-SeongWon",
-      "package": "packages/kr.ezra.quiz-2.0.0.ezplugin",
-      "sha256": "a4cd28dc977c3ed8312e08210159627ae066d233eabf817322f509eb91c35d40",
-      "size": 412914
+      "package": "packages/kr.ezra.quiz-4.0.0.ezplugin",
+      "sha256": "3932e0511d75e3bc44113f52b6581d4ff2b06c38d7912f72ee54bb5d2555bca7",
+      "size": 3700679
     },
     {
       "id": "kr.ezra.draw",
       "name": "행운추첨",
-      "version": "1.0.0",
-      "api": "0.10",
+      "version": "2.0.0",
+      "api": "0.11",
       "permissions": [
-        "control"
+        "control",
+        "file_read",
+        "file_write"
       ],
-      "description": "적어 둔 이름 가운데 한 사람을 뽑습니다. 돌아가는 이름판과 폭죽이 지금 화면 위에 덧씌워집니다",
+      "description": "이름·자동 목록·숫자 범위에서 한 번에 여럿을 뽑습니다. 성탄절·새해·부활절 등 효과음이 있는 테마가 들어 있고, 테마를 직접 만들 수도 있습니다",
       "author": "K-SeongWon",
-      "package": "packages/kr.ezra.draw-1.0.0.ezplugin",
-      "sha256": "37a5d0f3a85a1782ba4828f8b0f93674ca78db48e3cc7127362d2d9acf88d229",
-      "size": 359643
+      "package": "packages/kr.ezra.draw-2.0.0.ezplugin",
+      "sha256": "fa9de76cc074d2b8b1f4ca132112d57c0842b504e0cfc4ca47590befe16140a9",
+      "size": 2919760
     }
   ]
 }
