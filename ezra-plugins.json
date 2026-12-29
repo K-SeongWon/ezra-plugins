@@ -5,17 +5,20 @@
   "plugins": [
     {
       "id": "kr.ezra.countdown",
-      "name": "카운트다운",
-      "version": "1.0.0",
-      "api": "0.6",
+      "name": "이벤트 카운트다운",
+      "version": "2.0.0",
+      "api": "0.16",
       "permissions": [
-        "control"
+        "control",
+        "audio",
+        "file_read",
+        "file_write"
       ],
-      "description": "예배 시작·순서 전환까지 남은 시간을 메시지 레이어나 스테이지 화면에 보입니다",
+      "description": "새해·성탄처럼 특별한 순간을 다 함께 거꾸로 셉니다. 인터넷 표준 시각에 맞춰 저절로 시작하고, 정한 순간에 노래의 정한 곳이 들립니다",
       "author": "K-SeongWon",
-      "package": "packages/kr.ezra.countdown-1.0.0.ezplugin",
-      "sha256": "2dd6d5d12242d6d008d455951e8436b118945afd69dbe0c636319c2667f9a2ab",
-      "size": 343544
+      "package": "packages/kr.ezra.countdown-2.0.0.ezplugin",
+      "sha256": "4db4f0e905e87f76293e4a68cbbcdff148897396703513e8be7aa94d34321a5d",
+      "size": 5002687
     },
     {
       "id": "kr.ezra.quiz",
