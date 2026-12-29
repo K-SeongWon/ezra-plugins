@@ -20,19 +20,33 @@
     {
       "id": "kr.ezra.quiz",
       "name": "퀴즈쇼",
-      "version": "1.1.0",
-      "api": "0.6",
+      "version": "2.0.0",
+      "api": "0.10",
       "permissions": [
         "control",
         "file_read",
         "file_write",
         "web_page"
       ],
-      "description": "문제와 보기를 띄우고, 제한 시간이 끝나면 정답을 공개하고, 두 팀 점수를 셉니다. 휴대폰 참가자 페이지로 답을 받고 문제 목록을 저장합니다",
+      "description": "문제와 정답은 슬라이드로, 두 팀과 참가자의 점수 막대는 그 위의 플러그인 레이어로 띄웁니다. 휴대폰 참가자 페이지로 답을 받고 문제 목록을 저장합니다",
       "author": "K-SeongWon",
-      "package": "packages/kr.ezra.quiz-1.1.0.ezplugin",
-      "sha256": "b53f663ce0c849f1546a7a3d38ccb5127b0a6b5d9e8ee7d9c7d3a8a9539ef4bd",
-      "size": 394247
+      "package": "packages/kr.ezra.quiz-2.0.0.ezplugin",
+      "sha256": "a4cd28dc977c3ed8312e08210159627ae066d233eabf817322f509eb91c35d40",
+      "size": 412914
+    },
+    {
+      "id": "kr.ezra.draw",
+      "name": "행운추첨",
+      "version": "1.0.0",
+      "api": "0.10",
+      "permissions": [
+        "control"
+      ],
+      "description": "적어 둔 이름 가운데 한 사람을 뽑습니다. 돌아가는 이름판과 폭죽이 지금 화면 위에 덧씌워집니다",
+      "author": "K-SeongWon",
+      "package": "packages/kr.ezra.draw-1.0.0.ezplugin",
+      "sha256": "37a5d0f3a85a1782ba4828f8b0f93674ca78db48e3cc7127362d2d9acf88d229",
+      "size": 359643
     }
   ]
 }
