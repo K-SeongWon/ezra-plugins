@@ -6,7 +6,7 @@
     {
       "id": "kr.ezra.countdown",
       "name": "이벤트 카운트다운",
-      "version": "2.0.0",
+      "version": "2.1.1",
       "api": "0.16",
       "permissions": [
         "control",
@@ -16,14 +16,14 @@
       ],
       "description": "새해·성탄처럼 특별한 순간을 다 함께 거꾸로 셉니다. 인터넷 표준 시각에 맞춰 저절로 시작하고, 정한 순간에 노래의 정한 곳이 들립니다",
       "author": "K-SeongWon",
-      "package": "packages/kr.ezra.countdown-2.0.0.ezplugin",
-      "sha256": "4db4f0e905e87f76293e4a68cbbcdff148897396703513e8be7aa94d34321a5d",
-      "size": 5002687
+      "package": "packages/kr.ezra.countdown-2.1.1.ezplugin",
+      "sha256": "4a9cc4a15db7dfd3255373143a7ba63875801766d45f1849ea3f2a9b10504488",
+      "size": 5341024
     },
     {
       "id": "kr.ezra.quiz",
       "name": "퀴즈쇼",
-      "version": "5.0.0",
+      "version": "5.1.1",
       "api": "0.15",
       "permissions": [
         "control",
@@ -33,14 +33,14 @@
       ],
       "description": "여러 퀴즈쇼를 슬라이드로 만들고(타이틀·진행 순서·쉬는 시간·점수 화면), 문제은행에서 문제를 뽑거나 골라 넣고, 휴대폰으로 참가한 사람들과 객관식·주관식·부저로 진행합니다. 진행자는 휴대폰이나 노트북에서 정답과 응답을 보며 리모컨처럼 넘깁니다. QR 참가, 환영과 인사, 팀·개인 점수, 엑셀·AI로 문제 채우기, 효과음이 있는 테마",
       "author": "K-SeongWon",
-      "package": "packages/kr.ezra.quiz-5.0.0.ezplugin",
-      "sha256": "1dccb0ac27141efcb97c83cec81acc437400ddf6c406cf2bf431463e8a344bf4",
-      "size": 3901732
+      "package": "packages/kr.ezra.quiz-5.1.1.ezplugin",
+      "sha256": "7a669972983a8777db5b4d7460a142e1734bae838ced6db71e62419d21bfeda5",
+      "size": 4030380
     },
     {
       "id": "kr.ezra.draw",
       "name": "행운추첨",
-      "version": "2.0.0",
+      "version": "2.1.1",
       "api": "0.11",
       "permissions": [
         "control",
@@ -49,9 +49,9 @@
       ],
       "description": "이름·자동 목록·숫자 범위에서 한 번에 여럿을 뽑습니다. 성탄절·새해·부활절 등 효과음이 있는 테마가 들어 있고, 테마를 직접 만들 수도 있습니다",
       "author": "K-SeongWon",
-      "package": "packages/kr.ezra.draw-2.0.0.ezplugin",
-      "sha256": "fa9de76cc074d2b8b1f4ca132112d57c0842b504e0cfc4ca47590befe16140a9",
-      "size": 2919760
+      "package": "packages/kr.ezra.draw-2.1.1.ezplugin",
+      "sha256": "5df2eca5c8aef06aa72598bd510deb0c4eb081907bbf492b085369fa9f3263e4",
+      "size": 3007613
     }
   ]
 }
